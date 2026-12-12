@@ -29,7 +29,7 @@ I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to
 </p>
 
 - **Pontoon boat:** 3D-printed RC paddlewheel boat; a brushed motor and ESC drive the paddlewheel through a gear stage and a belt-and-sprocket stage.
-- **Joint-position sensor PCB:** USB-C board, designed in KiCad, that reads 16 Hall sensors over diametric magnets through a multiplexer, op-amp buffer and level shifter into an ESP32 ADC.
+- **Joint-position sensor PCB:** USB-C board, designed in KiCad, that reads 16 diametric magnets over Hall sensors through a multiplexer, op-amp buffer and level shifter into an ESP32 ADC.
 
 ## Papers
 
