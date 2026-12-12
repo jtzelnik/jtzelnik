@@ -4,9 +4,12 @@ Robotics engineer: M.S. Electrical and Computer Engineering (Dec 2026) and B.S. 
 I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to embedded firmware, real-time Linux, ROS 2, perception and learned control.
 
 <p align="center">
-  <img src="https://github.com/jtzelnik/realtime_gimbal_tracker/raw/main/docs/media/tracker_vid_small.gif" width="32%" alt="Pan/tilt gimbal tracking a target">
-  <img src="https://github.com/jtzelnik/RL_inv_pendulum/raw/main/docs/media/pendulum_small.gif" width="32%" alt="DQN controlling the physical cart-pendulum">
-  <img src="https://github.com/jtzelnik/HOPEJr_ros2_control/raw/main/docs/media/arm_small.gif" width="32%" alt="HOPEJr arm under gamepad teleop">
+  <img src="https://github.com/jtzelnik/realtime_gimbal_tracker/raw/main/docs/media/tracker_vid_small.gif" width="49%" alt="Pan/tilt gimbal tracking a target">
+  <img src="https://github.com/jtzelnik/realtime_gimbal_tracker/raw/main/docs/media/tracker_rviz_small.gif" width="49%" alt="The same gimbal visualized in RViz">
+</p>
+<p align="center">
+  <img src="https://github.com/jtzelnik/RL_inv_pendulum/raw/main/docs/media/pendulum_small.gif" width="49%" alt="DQN controlling the physical cart-pendulum">
+  <img src="https://github.com/jtzelnik/HOPEJr_ros2_control/raw/main/docs/media/arm_small.gif" width="49%" alt="HOPEJr arm under gamepad teleop">
 </p>
 
 ## Projects
@@ -26,18 +29,3 @@ I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to
 ## Contact
 
 jcelniker@gmail.com
-
-<!--
-**jtzelnik/jtzelnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
