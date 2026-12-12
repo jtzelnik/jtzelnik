@@ -23,12 +23,13 @@ I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to
 
 ## Smaller builds
 
-<img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/pontoon_boat.gif" width="40%" align="right" alt="3D-printed RC paddlewheel pontoon boat on the water">
+<p align="center">
+  <img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/boat_small.gif" width="49%" alt="3D-printed RC paddlewheel pontoon boat">
+  <img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/pcb.jpeg" width="49%" alt="16-channel Hall-sensor joint-position PCB">
+</p>
 
 - **Pontoon boat:** 3D-printed RC paddlewheel boat; a brushed motor and ESC drive the paddlewheel through a gear stage and a belt-and-sprocket stage.
 - **Joint-position sensor PCB:** USB-C board, designed in KiCad, that reads 16 Hall sensors over diametric magnets through a multiplexer, op-amp buffer and level shifter into an ESP32 ADC.
-
-<br clear="right">
 
 ## Papers
 
