@@ -24,8 +24,8 @@ I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to
 ## Smaller builds
 
 <p align="center">
-  <img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/boat_small.gif" width="49%" alt="3D-printed RC paddlewheel pontoon boat">
-  <img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/pcb.jpeg" width="49%" alt="16-channel Hall-sensor joint-position PCB">
+  <img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/boat_small.gif" height="300" alt="3D-printed RC paddlewheel pontoon boat">
+  <img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/pcb.jpeg" height="300" alt="16-channel Hall-sensor joint-position PCB">
 </p>
 
 - **Pontoon boat:** 3D-printed RC paddlewheel boat; a brushed motor and ESC drive the paddlewheel through a gear stage and a belt-and-sprocket stage.
