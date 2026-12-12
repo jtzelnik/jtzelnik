@@ -21,6 +21,15 @@ I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to
 | [HOPEJr_ros2_control](https://github.com/jtzelnik/HOPEJr_ros2_control) | 23-joint humanoid arm and hand under ros2_control, with MoveIt 2 planning and gamepad teleop | C++, ROS 2, MoveIt 2 |
 | [cpp_rt_template](https://github.com/jtzelnik/cpp_rt_template) | Starting point for periodic real-time loops on Linux | C++20, PREEMPT_RT |
 
+## Smaller builds
+
+<img src="https://github.com/jtzelnik/jtzelnik/raw/main/media/pontoon_boat.gif" width="40%" align="right" alt="3D-printed RC paddlewheel pontoon boat on the water">
+
+- **Pontoon boat:** 3D-printed RC paddlewheel boat; a brushed motor and ESC drive the paddlewheel through a gear stage and a belt-and-sprocket stage.
+- **Joint-position sensor PCB:** USB-C board, designed in KiCad, that reads 16 Hall sensors over diametric magnets through a multiplexer, op-amp buffer and level shifter into an ESP32 ADC.
+
+<br clear="right">
+
 ## Papers
 
 - [A Survey: Advancements Towards Real-Time in Linux-Based Systems Using ROS 2](https://github.com/jtzelnik/jtzelnik/blob/main/Celniker_Real-Time_ROS2.pdf) (2026)
