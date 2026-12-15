@@ -1,7 +1,7 @@
 # Jacob Celniker
 
 Robotics engineer: M.S. Electrical and Computer Engineering (Dec 2026) and B.S. Mechatronics Engineering, CSU Chico.
-I build complete robots on my own, from 3D-printed mechanics, wiring and PCBs to embedded firmware, real-time Linux, ROS 2, perception and learned control.
+I build complete robots from hardware design to inference optimization with 3D-printed mechanics, wiring and PCBs to embedded firmware, real-time Linux, ROS 2, perception and learned control.
 
 <p align="center">
   <img src="https://github.com/jtzelnik/realtime_gimbal_tracker/raw/main/docs/media/tracker_vid_small.gif" width="43%" alt="Pan/tilt gimbal tracking a target">
