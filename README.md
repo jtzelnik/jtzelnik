@@ -19,7 +19,7 @@ I build complete robots from hardware design to inference optimization with 3D-p
 | [realtime_gimbal_tracker](https://github.com/jtzelnik/realtime_gimbal_tracker) | Pan/tilt robot that detects, tracks and aims a laser at a moving target; 14 µs worst-case latency on an isolated PREEMPT_RT core | C++, ROS 2, TensorRT, Jetson Orin Nano |
 | [RL_inv_pendulum](https://github.com/jtzelnik/RL_inv_pendulum) | DQN trained directly on a physical cart-pendulum: swings up from rest and holds near upright | C++ on Raspberry Pi 4, PyTorch, ZeroMQ |
 | [HOPEJr_ros2_control](https://github.com/jtzelnik/HOPEJr_ros2_control) | 23-joint humanoid arm and hand under ros2_control, with MoveIt 2 planning and gamepad teleop | C++, ROS 2, MoveIt 2 |
-| [cpp_rt_template](https://github.com/jtzelnik/Linux_rt_tools) | Starting point for periodic real-time loops on Linux | C++20, PREEMPT_RT |
+| [Linux_rt_tools](https://github.com/jtzelnik/Linux_rt_tools) | Starting point for periodic real-time loops on Linux | C++20, PREEMPT_RT |
 
 ## Smaller builds
 
